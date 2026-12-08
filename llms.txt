@@ -1,0 +1,9 @@
+# /National Institute of Oral Diseases: NIOD Dental/
+
+Canonical Origin: https://haseeb-demo.github.io/national-institute-of-oral-diseases-niod-dental
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/national-institute-of-oral-diseases-niod-dental/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/national-institute-of-oral-diseases-niod-dental/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/national-institute-of-oral-diseases-niod-dental/robots.txt): Crawler rules and permissions.
